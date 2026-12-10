@@ -1,0 +1,23 @@
+[
+  {
+    "site": "branch-a",
+    "approved_backup": "internet",
+    "budget_seconds": 5,
+    "first_voice_path": "internet",
+    "seconds_to_approved_backup": 4
+  },
+  {
+    "site": "branch-b",
+    "approved_backup": "lte",
+    "budget_seconds": 8,
+    "first_voice_path": "lte",
+    "seconds_to_approved_backup": 7
+  },
+  {
+    "site": "branch-c",
+    "approved_backup": "internet",
+    "budget_seconds": 5,
+    "first_voice_path": "internet",
+    "seconds_to_approved_backup": 4
+  }
+]
