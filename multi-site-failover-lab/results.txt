@@ -1,0 +1,8 @@
+branch-a | PASS | First voice path | expected internet, observed internet
+branch-a | PASS | Recovery budget | limit 5s, observed 4s
+branch-b | PASS | First voice path | expected lte, observed lte
+branch-b | FAIL | Recovery budget | limit 8s, observed 9s
+branch-c | FAIL | First voice path | expected internet, observed mpls
+branch-c | PASS | Recovery budget | limit 5s, observed 5s
+
+Summary | 1 passed | 2 failed
