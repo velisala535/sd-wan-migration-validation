@@ -1,0 +1,11 @@
+$ python3 validate.py degraded
+PASS | voice | Pre-fault path | mpls
+PASS | voice | First post-fault path | internet
+FAIL | voice | Recovery budget | 8s observed; budget 5s
+Exit: 1
+
+$ python3 validate.py recovered
+PASS | voice | Pre-fault path | mpls
+PASS | voice | First post-fault path | internet
+PASS | voice | Recovery budget | 4s observed; budget 5s
+Exit: 0

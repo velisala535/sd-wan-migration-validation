@@ -1,0 +1,5 @@
+seconds,event,application,path
+0,forward,voice,mpls
+10,primary_down,,mpls
+12,forward,bulk,internet
+14,forward,voice,internet
